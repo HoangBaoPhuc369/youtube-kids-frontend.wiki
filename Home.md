@@ -2,9 +2,9 @@
 ## Thành viên thực hiện
 Tên trường: Trường Đại học công nghệ TP.HCM
 Thành viên thực hiện đề tài:
-Lê Minh Huy
-Phạm Hữu Kỳ
-Hoàng Bảo Phúc
+* Lê Minh Huy
+* Phạm Hữu Kỳ
+* Hoàng Bảo Phúc
 ## Chi Tiết Ý Tưởng
 - Tạo và phân quyền người dùng (cha mẹ, con cái…) cân nhắc cơ chế bảo mật (sử dụng Auth0 React SDK).
 - Trang chủ hiển thị các clip theo chủ đề tư duy sáng tạo, kỹ năng sống, học làm người phù hợp với từng độ tuổi 3-10 và 11-14.
